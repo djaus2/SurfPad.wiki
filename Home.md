@@ -30,3 +30,5 @@ When you run the UWP app press the relevant button (BT or USB Serial) Setup.
 
 When connected and handshake completed go back to main page and press [Load App Menu]
 
+More details later.
+
