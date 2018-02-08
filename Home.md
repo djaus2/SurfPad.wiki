@@ -21,11 +21,10 @@ _**To set the mode (BT or USB Serial) you need to:**_
 
 Set that in the remote (Arduino ) app
 
-Set in the UWP app in the Data/menus.json file
+Set in the UWP app in the Data/menus.json file:
 
-   { "Comment_sUseSerial": "Either BT for Bluetooth, or USB for USB Serial" },
-
-   { "sUseSerial": "USB" } <-- Set to BT or USB
+*    { "Comment_sUseSerial": "Either BT for Bluetooth, or USB for USB Serial" },
+*    { "sUseSerial": "USB" } <-- Set to BT or USB
 
 When you run the UWP app press the relevant button (BT or USB Serial) Setup.
 
