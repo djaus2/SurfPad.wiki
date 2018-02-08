@@ -16,3 +16,18 @@
 [   (iv)  Connectivity-Win 10 IoT-Core Remote App](http://embedded101.com/Blogs/David-Jones/entryid/804/SurfPad-Your-old-Surface-as-a-Remote-App-Touchpad-Bluetooth-Connectivity-4-4)
  
 [5. USB Serial Connectivity](http://embedded101.com/Blogs/David-Jones/entryid/805/SurfPad-Your-old-Surface-as-a-Remote-App-Touchpad-USB-Serial-Connectivity)
+
+_**To set the mode (BT or USB Serial) you need to:**_
+
+Set that in the remote (Arduino ) app
+
+Set in the UWP app in the Data/menus.json file
+
+   { "Comment_sUseSerial": "Either BT for Bluetooth, or USB for USB Serial" },
+
+   { "sUseSerial": "USB" } <-- Set to BT or USB
+
+When you run the UWP app press the relevant button (BT or USB Serial) Setup.
+
+When connected and handshake completed go back to main page and press [Load App Menu]
+
