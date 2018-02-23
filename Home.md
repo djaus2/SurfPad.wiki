@@ -19,6 +19,8 @@
 
 [6. TCPIP Socket Connectivity](http://embedded101.com/Blogs/David-Jones/entryid/806/SurfPad-Your-old-Surface-as-a-Remote-App-Touchpad-Socket-Connectivity)
 
+[7. State Machine Specification](http://embedded101.com/Blogs/David-Jones/entryid/807/SurfPad-Your-old-Surface-as-a-Remote-App-Touchpad-SurfPad-States)
+
 _**To set the mode (BT or USB Serial or Sockets) you need to:**_
 
 Arduino mode is now set by jumper: Ground one of A0, A1, A2 to get BT, USB or Socket mode.
