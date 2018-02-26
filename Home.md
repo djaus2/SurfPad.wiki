@@ -24,6 +24,7 @@
 _**To set the mode (BT or USB Serial or Sockets) you need to:**_
 
 Arduino mode is now set by jumper: Ground one of A0, A1, A2 to get BT, USB or Socket mode.
+Similarly RPI has jumpers at pins 3, 5 and 7  set one hi and ground other two.
 
 Set in the UWP app in the Data/menus.json file:
 
